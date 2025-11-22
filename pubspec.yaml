@@ -1,0 +1,33 @@
+name: modatotal
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Dependencies para cámara y permisos
+  image_picker: ^1.0.4
+  permission_handler: ^11.0.1
+  cached_network_image: ^3.3.0
+  
+  # Firebase dependencies
+  firebase_core: ^2.24.0
+  firebase_auth: ^4.17.3
+  cloud_firestore: ^4.13.4
+  firebase_storage: ^11.5.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
